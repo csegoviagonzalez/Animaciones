@@ -8,7 +8,7 @@ Instituto de Matemáticas, UNAM, Unidad Oaxaca.
 
 Ricardo Gómez-Aíza and Carlos Segovia
 
-- [▶ Espinosa's branches](https://csegoviagonzalez.github.io/Animaciones/Ramas_de_Espinosa.html)
+- [▶ Young diagonals](https://csegoviagonzalez.github.io/Animaciones/Ramas_de_Espinosa.html)
 - [▶ Families by excess and length](https://csegoviagonzalez.github.io/Animaciones/Young_exceso.html)
 - [▶ Newton's recurrence](https://csegoviagonzalez.github.io/Animaciones/Young_recorrido.html)
 
