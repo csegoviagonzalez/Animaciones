@@ -16,7 +16,7 @@ Ricardo Gómez-Aíza and Carlos Segovia
 
 Carlos Segovia
 
-- [▶ Young's lattice in motion](https://csegoviagonzalez.github.io/Animaciones/RiemannHypothesis-Presentacion.html)
+- [▶ Young's lattice in motion](https://csegoviagonzalez.github.io/Animaciones/Reticula_de_Young.html)
 - [▶ Partitions and saturation margins](https://csegoviagonzalez.github.io/Animaciones/Particiones_y_ramas.html)
 
 ---
